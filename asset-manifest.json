@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Tharun-575/FUTURE_FS_03.git/static/css/main.6ddf866b.css",
+    "main.js": "/Tharun-575/FUTURE_FS_03.git/static/js/main.9c023787.js",
+    "static/js/453.93fb5ed5.chunk.js": "/Tharun-575/FUTURE_FS_03.git/static/js/453.93fb5ed5.chunk.js",
+    "static/media/gym2.jpg": "/Tharun-575/FUTURE_FS_03.git/static/media/gym2.b0d86b9dc46dd8610579.jpg",
+    "index.html": "/Tharun-575/FUTURE_FS_03.git/index.html",
+    "main.6ddf866b.css.map": "/Tharun-575/FUTURE_FS_03.git/static/css/main.6ddf866b.css.map",
+    "main.9c023787.js.map": "/Tharun-575/FUTURE_FS_03.git/static/js/main.9c023787.js.map",
+    "453.93fb5ed5.chunk.js.map": "/Tharun-575/FUTURE_FS_03.git/static/js/453.93fb5ed5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6ddf866b.css",
+    "static/js/main.9c023787.js"
+  ]
+}
